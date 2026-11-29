@@ -1,0 +1,26 @@
+[
+  {
+    "path": "docs/usage/troubleshooting.md",
+    "sha256": "f616f1de565ebfebdc7792cb2ed6d0c894b27b7c943c37b558ee925c176128dd"
+  },
+  {
+    "path": "tests/entrypoints/openai/chat_completion/test_include_reasoning.py",
+    "sha256": "60d42a82c131f31c65042732f91e9048470c763ae69e62532c70f8ac27f16598"
+  },
+  {
+    "path": "tests/entrypoints/openai/chat_completion/test_serving_chat.py",
+    "sha256": "43011d2d2a1cf412ccdd061822d3ad0221b136929a2e7059b7d8d7a2b9ed68a5"
+  },
+  {
+    "path": "tests/utils_/test_async_utils.py",
+    "sha256": "8f24bcb62f237b17d4ab5ab9adbf27888b0cbc289e1039045a60e567ab082ed6"
+  },
+  {
+    "path": "vllm/entrypoints/openai/chat_completion/serving.py",
+    "sha256": "2c29e871ef8c460270d5c7a3c81257d4c73c32eeeb3ce2dbd87825ec6836be1b"
+  },
+  {
+    "path": "vllm/utils/async_utils.py",
+    "sha256": "38dc83a95ba2e38fdb8a61e437ad31b45e225e247e1be9b3447d35b974b837e8"
+  }
+]
